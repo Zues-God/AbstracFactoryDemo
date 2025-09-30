@@ -1,0 +1,8 @@
+E:\AbstracFactory\AbstracFactory\bin\Debug\AbstracFactory.exe.config
+E:\AbstracFactory\AbstracFactory\bin\Debug\AbstracFactory.exe
+E:\AbstracFactory\AbstracFactory\bin\Debug\AbstracFactory.pdb
+E:\AbstracFactory\AbstracFactory\obj\Debug\AbstracFactory.csproj.AssemblyReference.cache
+E:\AbstracFactory\AbstracFactory\obj\Debug\AbstracFactory.csproj.CoreCompileInputs.cache
+E:\AbstracFactory\AbstracFactory\obj\Debug\AbstracFactory.exe
+E:\AbstracFactory\AbstracFactory\obj\Debug\AbstracFactory.pdb
+E:\AbstracFactory\AbstracFactory\obj\Debug\AbstracFactory.exe.config
